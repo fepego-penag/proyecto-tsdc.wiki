@@ -18,7 +18,7 @@
 
 ## CONS
 
-### Ressembler
+### Resemble JS
 
 * Requiere de alto mantenimiento de los casos de prueba, si la GUI cambia con alta frecuencia.
 * La comparación de la imagen esta basada en la coincidencia de pixeles, esto puede generar issues que no son de gran relevancia. Para comprender la herramienta es bastante útil, pero quizás esto pueda causar algunas dificultades en aplicaciones de mayor complejidad.
