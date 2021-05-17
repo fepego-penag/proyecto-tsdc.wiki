@@ -18,8 +18,9 @@
 
 ### Ressembler
 
+* Requiere de alto mantenimiento de los casos de prueba, si la GUI cambia con alta frecuencia. 
 
 ### Backstop JS
 
 * Cuando la pagina tarda en cargar, puede generar falsos positivos al tomar un screenshot incoherente con el escenario ejecutado
-* Puede ser dificil la ubicación de los selectores
+* Pueden ocurrir desactualizaciones si la identificación de los selectores se modifica.
