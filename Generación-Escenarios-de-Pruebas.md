@@ -4,15 +4,15 @@
 
 Se desarrollaron 3 estrategias de pruebas:
 
-* Pool de datos a-priori
-* Pool de datos dinámico (pseudo aleatorio)
-* Escenarios aleatorios:
+1 Pool de datos a-priori
+2 Pool de datos dinámico (pseudo aleatorio)
+3 Escenarios aleatorios:
     * Escenario aleatorio FAKER
     * Escenario aleatorio KRAKEN
 
 ## Descripción de la generación de los casos:
 
-## Instrucciones Pruebas con datos Aleatorios MOCKAROO - Cypress (Estrategia escenario a priori)
+## 1. Estrategia escenario a priori: Instrucciones Pruebas con datos Aleatorios MOCKAROO - Cypress
 
 Se realizaron escenarios de pruebas bajo la estrategia de escenarios aleatorios usando Mockaroo como herramienta de generación de datos. Las pruebas se encuentran en cypress/integration/pool-datos-a-priori.
 
@@ -24,11 +24,13 @@ Realizar la ejecución de instalación de dependencias npm install
 Ejecutar Cypress desde node modules con el siguiente comando: ./node_modules/.bin/cypress open
 No hay orden determinado para cada escenario de prueba se pueden ejecutar en desorden.
 
-## Instrucciones Pruebas Con Pool de Datos Dinámico (Pseudo Aleatorio) MOCKAROO - Cypress
+## 2. Instrucciones Pruebas Con Pool de Datos Dinámico (Pseudo Aleatorio): MOCKAROO - Cypress
 
 Los datos de prueba son obtenidos desde Mockaroo, fue necesaria la creación de una cuenta y la creación de un esquema de datos para cada caso implementado. El generador de Mockaroo suministra los datos para cada campo requerido y estos pueden ser obtenidos a traves de la URL generada con el MOCK API. Desde CYPRESS se hace el llamado de los datos y estos son obtenidos de modo aleatorio buscando entre la cantidad de registros que se generaron con el mock. 
 
-## Instrucciones Pruebas Escenario Aleatorio CYPRESS con FAKER
+## 3. Instrucciones Pruebas Escenario Aleatorio 
+
+###CYPRESS con FAKER
 
 Se realizaron escenarios de pruebas bajo la estrategia de escenarios aleatorios usando Faker como herramienta de generación de datos. Las pruebas se encuentran en cypress/integration/datos-aleatorios-faker.
 
@@ -40,7 +42,7 @@ Realizar la ejecución de instalación de dependencias npm install
 Ejecutar Cypress desde node modules con el siguiente comando: ./node_modules/.bin/cypress open
 No hay orden determinado para cada escenario de prueba se pueden ejecutar en desorden.
 
-## Instrucciones Pruebas Escenario Aleatorio KRAKEN con FAKER
+### KRAKEN con FAKER
 
 Tener funcionando Ghost en su versión 3.42.5 de forma local, asegurándose que el puerto de salida es http://localhost:2368/
 Tener configurado Kraken en la maquina en la que se vaya a ejecutar la carpeta con las pruebas.
