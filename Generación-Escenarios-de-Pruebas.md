@@ -30,7 +30,7 @@ Los datos de prueba son obtenidos desde Mockaroo, fue necesaria la creación de 
 
 ## 3. Instrucciones Pruebas Escenario Aleatorio 
 
-###CYPRESS con FAKER
+### CYPRESS con FAKER
 
 Se realizaron escenarios de pruebas bajo la estrategia de escenarios aleatorios usando Faker como herramienta de generación de datos. Las pruebas se encuentran en cypress/integration/datos-aleatorios-faker.
 
