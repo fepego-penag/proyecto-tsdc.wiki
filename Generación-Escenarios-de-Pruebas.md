@@ -53,3 +53,5 @@ Ejecutar por medio de consola el siguiente comando: bundle exec kraken-mobile se
 Ejecutar por medio de consola el siguiente comando: bundle exec kraken-mobile run.
 La herramienta Kraken se ejecutará y podrá visualizar los snapshots de cada una de las pruebas.
 Para visualizar el reporte en html puede hacerlo desde la ruta: "reports/*" en cada carpeta se encuentra cada uno de los 20 escenarios propuestos, para cada escenario se cuenta con 3 datos aleatorios ingresados a los campos usando faker.
+
+Nota: Ver en el README los escenarios implementados con KRAKEN.
