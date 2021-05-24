@@ -6,8 +6,9 @@ Se desarrollaron 3 estrategias de pruebas:
 
 * Pool de datos a-priori
 * Pool de datos dinámico (pseudo aleatorio)
-* Escenario aleatorio FAKER
-* Escenario aleatorio KRAKEN
+* Escenarios aleatorios:
+    * Escenario aleatorio FAKER
+    * Escenario aleatorio KRAKEN
 
 ## Descripción de la generación de los casos:
 
